@@ -1,0 +1,3045 @@
+[ {
+  "issue" : 2146,
+  "fixedOn" : "2021-02-02",
+  "fixCommit" : "ab4dd9c9245b1e962b33007c83439f21f9f63fcc",
+  "baseCommit" : "ae4368f407a9fec507b3ab2c6fdb6207722b42af",
+  "changes" : [ {
+    "path" : "src/main/java/org/springframework/data/jpa/domain/SpecificationComposition.java",
+    "from" : 32,
+    "to" : 32
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/domain/SpecificationComposition.java",
+    "from" : 47,
+    "to" : 48
+  } ]
+}, {
+  "issue" : 2111,
+  "fixedOn" : "2021-03-02",
+  "fixCommit" : "32b6163c49b7667e0d86d52022f9e17bd555423a",
+  "baseCommit" : "eb023fc77af530b22ec6a0e158fad3cb3cd13e62",
+  "changes" : [ {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 31,
+    "to" : 31
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 44,
+    "to" : 44
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 48,
+    "to" : 48
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 53,
+    "to" : 53
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 623,
+    "to" : 623
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 624,
+    "to" : 624
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 626,
+    "to" : 627
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 630,
+    "to" : 630
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 632,
+    "to" : 638
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 641,
+    "to" : 648
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 649,
+    "to" : 649
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 653,
+    "to" : 654
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 656,
+    "to" : 659
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 662,
+    "to" : 663
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 674,
+    "to" : 674
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 679,
+    "to" : 681
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 685,
+    "to" : 688
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 692,
+    "to" : 692
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 713,
+    "to" : 718
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 722,
+    "to" : 722
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 723,
+    "to" : 723
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 726,
+    "to" : 737
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 741,
+    "to" : 741
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 743,
+    "to" : 743
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 745,
+    "to" : 745
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 747,
+    "to" : 747
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 749,
+    "to" : 749
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 751,
+    "to" : 751
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 753,
+    "to" : 758
+  } ]
+}, {
+  "issue" : 2288,
+  "fixedOn" : "2021-10-07",
+  "fixCommit" : "93705f1a9e85e004a0d5c25b726024da418c4c13",
+  "baseCommit" : "648bd74be5f34a115fdc0e569a2e3fb3d3d52cd3",
+  "changes" : [ {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 45,
+    "to" : 45
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 87,
+    "to" : 87
+  } ]
+}, {
+  "issue" : 2330,
+  "fixedOn" : "2021-10-12",
+  "fixCommit" : "87da84b7e7ba7fcaaf8dfdc40c7d5d85315f0044",
+  "baseCommit" : "8780c967499950d2ca83971abc87892e9f052fef",
+  "changes" : [ {
+    "path" : "src/main/java/org/springframework/data/jpa/provider/PersistenceProvider.java",
+    "from" : 22,
+    "to" : 22
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/provider/PersistenceProvider.java",
+    "from" : 25,
+    "to" : 25
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/provider/PersistenceProvider.java",
+    "from" : 26,
+    "to" : 26
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/provider/PersistenceProvider.java",
+    "from" : 31,
+    "to" : 31
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/provider/PersistenceProvider.java",
+    "from" : 95,
+    "to" : 95
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/provider/PersistenceProvider.java",
+    "from" : 293,
+    "to" : 293
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 89,
+    "to" : 89
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 262,
+    "to" : 262
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 267,
+    "to" : 267
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 269,
+    "to" : 269
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 276,
+    "to" : 276
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 298,
+    "to" : 298
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 300,
+    "to" : 300
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 303,
+    "to" : 303
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 308,
+    "to" : 308
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 310,
+    "to" : 310
+  } ]
+}, {
+  "issue" : 2280,
+  "fixedOn" : "2022-01-05",
+  "fixCommit" : "27f6866e6086c361cafa8c1747e70fc9287a3583",
+  "baseCommit" : "bca2adc32a635e8381951a1e044fd4c5bd8b989d",
+  "changes" : [ {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 40,
+    "to" : 40
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 45,
+    "to" : 45
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 75,
+    "to" : 75
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 294,
+    "to" : 294
+  }, {
+    "path" : "src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 467,
+    "to" : 467
+  } ]
+}, {
+  "issue" : 2176,
+  "fixedOn" : "2022-02-15",
+  "fixCommit" : "a7fd176643db9399e2e3cd305ac3213131ebde6e",
+  "baseCommit" : "2f13a5eb922b804a2e17626e20ac514c35080026",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 58,
+    "to" : 58
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 148,
+    "to" : 148
+  } ]
+}, {
+  "issue" : 2414,
+  "fixedOn" : "2022-02-15",
+  "fixCommit" : "6018c7c5f7efe9545999266114835cd192e3490c",
+  "baseCommit" : "71c40f1f006bed7ef007ca507cada9c2b34f84c3",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 83,
+    "to" : 83
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 213,
+    "to" : 219
+  } ]
+}, {
+  "issue" : 2438,
+  "fixedOn" : "2022-02-15",
+  "fixCommit" : "02937e2b058f50a9349f5b0214e4f2c3e78c6c29",
+  "baseCommit" : "0ccf4a148d61e2bced65f3de38bca325d4023c80",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByExample.java",
+    "from" : 2,
+    "to" : 2
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByExample.java",
+    "from" : 47,
+    "to" : 47
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByExample.java",
+    "from" : 85,
+    "to" : 86
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 2,
+    "to" : 2
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 48,
+    "to" : 48
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 88,
+    "to" : 89
+  } ]
+}, {
+  "issue" : 2018,
+  "fixedOn" : "2022-05-18",
+  "fixCommit" : "6be9b1460e45f4f5bbdfdbf6139a1651e7f75830",
+  "baseCommit" : "13ae7e586a801040e33a573b2d70fd4ac348f6d5",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryLookupStrategy.java",
+    "from" : 30,
+    "to" : 30
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryLookupStrategy.java",
+    "from" : 49,
+    "to" : 49
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryLookupStrategy.java",
+    "from" : 175,
+    "to" : 180
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryLookupStrategy.java",
+    "from" : 248,
+    "to" : 251
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryLookupStrategy.java",
+    "from" : 252,
+    "to" : 252
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryLookupStrategy.java",
+    "from" : 286,
+    "to" : 286
+  } ]
+}, {
+  "issue" : 2054,
+  "fixedOn" : "2022-05-23",
+  "fixCommit" : "0aa6d7d6e79554e23cdfe65c18565735cac78a99",
+  "baseCommit" : "724538999a73cfd5077b35ab03d1fa5e253a9c9f",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 311,
+    "to" : 311
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 753,
+    "to" : 753
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 802,
+    "to" : 802
+  } ]
+}, {
+  "issue" : 2551,
+  "fixedOn" : "2022-05-31",
+  "fixCommit" : "782bcf325d1aaab5a0e9c6da37af147646f7bc12",
+  "baseCommit" : "f8d85b6f14439c0fb7b46f6b495cb0011108c9e7",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 49,
+    "to" : 49
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 167,
+    "to" : 167
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 245,
+    "to" : 245
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 248,
+    "to" : 249
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 251,
+    "to" : 252
+  } ]
+}, {
+  "issue" : 1869,
+  "fixedOn" : "2022-06-13",
+  "fixCommit" : "f2e7bddb5aa4610f8a5fcf233e44df66ca2011cb",
+  "baseCommit" : "b57eb85a230d3a05e45276052ef62b1249e5a0e6",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 117,
+    "to" : 118
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 593,
+    "to" : 594
+  } ]
+}, {
+  "issue" : 1854,
+  "fixedOn" : "2022-06-14",
+  "fixCommit" : "cb6c74f89d534770f20bc56a15e3a169609a5d2a",
+  "baseCommit" : "f2e7bddb5aa4610f8a5fcf233e44df66ca2011cb",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaEntityInformationSupport.java",
+    "from" : 18,
+    "to" : 18
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaEntityInformationSupport.java",
+    "from" : 31,
+    "to" : 31
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaEntityInformationSupport.java",
+    "from" : 61,
+    "to" : 61
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaEntityInformationSupport.java",
+    "from" : 64,
+    "to" : 64
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaEntityInformationSupport.java",
+    "from" : 66,
+    "to" : 66
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 18,
+    "to" : 24
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 25,
+    "to" : 25
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 33,
+    "to" : 33
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 36,
+    "to" : 36
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 41,
+    "to" : 41
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 53,
+    "to" : 53
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 60,
+    "to" : 60
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 64,
+    "to" : 64
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 66,
+    "to" : 66
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 68,
+    "to" : 68
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 90,
+    "to" : 90
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 150,
+    "to" : 152
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 154,
+    "to" : 154
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 157,
+    "to" : 157
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 160,
+    "to" : 160
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 166,
+    "to" : 167
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 170,
+    "to" : 170
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 212,
+    "to" : 212
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 240,
+    "to" : 240
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 242,
+    "to" : 242
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 301,
+    "to" : 417
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaPersistableEntityInformation.java",
+    "from" : 17,
+    "to" : 17
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaPersistableEntityInformation.java",
+    "from" : 35,
+    "to" : 35
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaPersistableEntityInformation.java",
+    "from" : 37,
+    "to" : 37
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaPersistableEntityInformation.java",
+    "from" : 39,
+    "to" : 40
+  } ]
+}, {
+  "issue" : 2607,
+  "fixedOn" : "2022-08-25",
+  "fixCommit" : "9fd0e475149c9ebc16d750f20119c45cda69750e",
+  "baseCommit" : "65d524e3198e58970064159865fe482d9c92d2fa",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 198,
+    "to" : 198
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 208,
+    "to" : 208
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 244,
+    "to" : 244
+  } ]
+}, {
+  "issue" : 2593,
+  "fixedOn" : "2022-09-23",
+  "fixCommit" : "22663503f10b592cbd87d2cd8400aca1a5ddac95",
+  "baseCommit" : "8f4156b848cfff3536dbb289964162a7ca9ee7a3",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 28,
+    "to" : 28
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 85,
+    "to" : 85
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 477,
+    "to" : 477
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 481,
+    "to" : 481
+  } ]
+}, {
+  "issue" : 2699,
+  "fixedOn" : "2022-11-14",
+  "fixCommit" : "4b1ac8a7f3d84fbefcc6fe679b5f9bb5e29c9ffa",
+  "baseCommit" : "c5e53d5799e699d5f9a9c4ef09092f1987c890ad",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 41,
+    "to" : 41
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 167,
+    "to" : 167
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 211,
+    "to" : 211
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 214,
+    "to" : 218
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 220,
+    "to" : 220
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 222,
+    "to" : 222
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 32,
+    "to" : 32
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 35,
+    "to" : 35
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 46,
+    "to" : 46
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 62,
+    "to" : 62
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 71,
+    "to" : 71
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 74,
+    "to" : 77
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 79,
+    "to" : 79
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 81,
+    "to" : 85
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityManagerBeanDefinitionRegistrarPostProcessor.java",
+    "from" : 87,
+    "to" : 87
+  } ]
+}, {
+  "issue" : 2716,
+  "fixedOn" : "2022-12-05",
+  "fixCommit" : "b0aa2b67546698fefc4218393ea9eebc01524c69",
+  "baseCommit" : "f40b39c3ec1039c36f4545ee9a5f74c6451d850a",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 834,
+    "to" : 834
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 854,
+    "to" : 854
+  } ]
+}, {
+  "issue" : 2719,
+  "fixedOn" : "2022-12-05",
+  "fixCommit" : "f40b39c3ec1039c36f4545ee9a5f74c6451d850a",
+  "baseCommit" : "a95d25aa8b1481689f798b6f735b918ca19dd8d9",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 18,
+    "to" : 18
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 45,
+    "to" : 45
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 170,
+    "to" : 171
+  } ]
+}, {
+  "issue" : 2527,
+  "fixedOn" : "2022-12-21",
+  "fixCommit" : "e737efde6bcbcf7f78ab583a4127c8f50d2c41fc",
+  "baseCommit" : "1604a22d18f7b357fa7a8cc2446b4319fbd2386b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityGraphFactory.java",
+    "from" : 18,
+    "to" : 19
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityGraphFactory.java",
+    "from" : 23,
+    "to" : 23
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityGraphFactory.java",
+    "from" : 29,
+    "to" : 29
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityGraphFactory.java",
+    "from" : 44,
+    "to" : 44
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityGraphFactory.java",
+    "from" : 48,
+    "to" : 48
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityGraphFactory.java",
+    "from" : 51,
+    "to" : 51
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/EntityGraphFactory.java",
+    "from" : 53,
+    "to" : 54
+  } ]
+}, {
+  "issue" : 2773,
+  "fixedOn" : "2023-01-30",
+  "fixCommit" : "64b5a22a24b42e8660f441897b001e4b594fff1c",
+  "baseCommit" : "6dc008fb050811164969d3f1354de14da27d5890",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/DefaultQueryEnhancer.java",
+    "from" : 49,
+    "to" : 49
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 18,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 32,
+    "to" : 32
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 36,
+    "to" : 36
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 403,
+    "to" : 403
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 21,
+    "to" : 23
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 24,
+    "to" : 24
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 572,
+    "to" : 572
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 594,
+    "to" : 596
+  } ]
+}, {
+  "issue" : 2820,
+  "fixedOn" : "2023-03-03",
+  "fixCommit" : "752fe463ed0cd209e8792a3124aa5d3c1bb2877a",
+  "baseCommit" : "aab0efa5df549a392da30a0bf5f290987ca6fa77",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 17,
+    "to" : 17
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 26,
+    "to" : 27
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 72,
+    "to" : 73
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 178,
+    "to" : 179
+  } ]
+}, {
+  "issue" : 2796,
+  "fixedOn" : "2023-03-21",
+  "fixCommit" : "8d4c40f5cbab1b39b7e9acc99184793cedcc0420",
+  "baseCommit" : "49ab0cfbd87f8a6e3c965da5076e906e51c2fad9",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 18,
+    "to" : 23
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 527,
+    "to" : 527
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 529,
+    "to" : 530
+  } ]
+}, {
+  "issue" : 2032,
+  "fixedOn" : "2023-03-22",
+  "fixCommit" : "efc9aed64ec659192e9482657f5becdbcc9084ab",
+  "baseCommit" : "c5cc99714be9bc9c7cacb7f2b76bc703b5e95264",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryTransformer.java",
+    "from" : 245,
+    "to" : 245
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryParsingToken.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryParsingToken.java",
+    "from" : 55,
+    "to" : 55
+  } ]
+}, {
+  "issue" : 2848,
+  "fixedOn" : "2023-03-22",
+  "fixCommit" : "99737cc8d7b8ab4066dc56ca15c6d24a675eadb7",
+  "baseCommit" : "2f6955ec0ac78a220c97e7846ee4ce173fbd1380",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRuntimeHints.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRuntimeHints.java",
+    "from" : 21,
+    "to" : 21
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRuntimeHints.java",
+    "from" : 78,
+    "to" : 78
+  } ]
+}, {
+  "issue" : 2348,
+  "fixedOn" : "2023-03-29",
+  "fixCommit" : "e300bd89dd6cfa98a81969db8944a5ab9250083b",
+  "baseCommit" : "8121a5429d4edb0e4b99f34c5204c4fe5f5d281b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryTransformer.java",
+    "from" : 278,
+    "to" : 278
+  } ]
+}, {
+  "issue" : 2897,
+  "fixedOn" : "2023-04-18",
+  "fixCommit" : "393fa635bd4ecf71a5aa4af951c2acbb898290de",
+  "baseCommit" : "9fae43d85bac4034cacc613044f5d1d6716e1baa",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 312,
+    "to" : 312
+  } ]
+}, {
+  "issue" : 2915,
+  "fixedOn" : "2023-05-30",
+  "fixCommit" : "192ba02bcb4bff2fa55394fa31514bd89a762b21",
+  "baseCommit" : "6c315a3bbc38f3facaa6c6c36a2575afa678ce19",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryExecution.java",
+    "from" : 334,
+    "to" : 334
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryExecution.java",
+    "from" : 337,
+    "to" : 337
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryExecution.java",
+    "from" : 339,
+    "to" : 339
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryExecution.java",
+    "from" : 341,
+    "to" : 342
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryExecution.java",
+    "from" : 345,
+    "to" : 348
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryExecution.java",
+    "from" : 351,
+    "to" : 352
+  } ]
+}, {
+  "issue" : 2991,
+  "fixedOn" : "2023-06-02",
+  "fixCommit" : "03cb819e24b572568429acbd1a275af7c4c0c943",
+  "baseCommit" : "28de27107d7cfab44b20529696652d269c8f6a96",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/CrudMethodMetadata.java",
+    "from" : 35,
+    "to" : 35
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/CrudMethodMetadata.java",
+    "from" : 68,
+    "to" : 68
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/CrudMethodMetadataPostProcessor.java",
+    "from" : 58,
+    "to" : 58
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/CrudMethodMetadataPostProcessor.java",
+    "from" : 184,
+    "to" : 184
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 373,
+    "to" : 380
+  } ]
+}, {
+  "issue" : 2996,
+  "fixedOn" : "2023-06-08",
+  "fixCommit" : "2e489cb4fca1b2414e489936be4d3f2a55bdde79",
+  "baseCommit" : "90de69354af5c00e3896e815a4e6fca4c6f6e4ad",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/KeysetScrollSpecification.java",
+    "from" : 24,
+    "to" : 24
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/KeysetScrollSpecification.java",
+    "from" : 63,
+    "to" : 63
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/KeysetScrollSpecification.java",
+    "from" : 66,
+    "to" : 66
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/KeysetScrollSpecification.java",
+    "from" : 68,
+    "to" : 68
+  } ]
+}, {
+  "issue" : 2999,
+  "fixedOn" : "2023-06-13",
+  "fixCommit" : "de9301886e1352965d7110183ba702cd05a96ca0",
+  "baseCommit" : "be58b75d93d03702e35e498d9311b3e8b6ebe5c8",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ScrollDelegate.java",
+    "from" : 83,
+    "to" : 83
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ScrollDelegate.java",
+    "from" : 87,
+    "to" : 87
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ScrollDelegate.java",
+    "from" : 90,
+    "to" : 90
+  } ]
+}, {
+  "issue" : 3015,
+  "fixedOn" : "2023-06-26",
+  "fixCommit" : "37e88e9aa58fcbe1647821cbdb71d7a1443dfa05",
+  "baseCommit" : "13a4661bc0d07acb6b107c2ee5ca9b57504f0a64",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 258,
+    "to" : 258
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 260,
+    "to" : 262
+  } ]
+}, {
+  "issue" : 3038,
+  "fixedOn" : "2023-06-26",
+  "fixCommit" : "57a6f726b49b34609f47ffdb83e9054a164ce9a9",
+  "baseCommit" : "e8d08ddd2707117ac386a4327ea8e7521ca0d9cd",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 99,
+    "to" : 99
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 317,
+    "to" : 320
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 518,
+    "to" : 518
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 522,
+    "to" : 522
+  } ]
+}, {
+  "issue" : 3077,
+  "fixedOn" : "2023-07-20",
+  "fixCommit" : "b91fd82cb2d5864012148070c3fcc9c65c706aeb",
+  "baseCommit" : "2d5df9673334bb5f60a9779265ecc7c193a2d7b4",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 19,
+    "to" : 19
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 36,
+    "to" : 36
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 156,
+    "to" : 156
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 228,
+    "to" : 230
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 236,
+    "to" : 236
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 243,
+    "to" : 243
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/JpaMetamodelEntityInformation.java",
+    "from" : 248,
+    "to" : 248
+  } ]
+}, {
+  "issue" : 3254,
+  "fixedOn" : "2023-12-08",
+  "fixCommit" : "94da1837d45dc86064fd10c220d04a09952fbb32",
+  "baseCommit" : "970b7f0312993375a746153eefbd47c21d98fedc",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 22,
+    "to" : 22
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 28,
+    "to" : 28
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 39,
+    "to" : 39
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 43,
+    "to" : 43
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 45,
+    "to" : 46
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 53,
+    "to" : 57
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 84,
+    "to" : 84
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 85,
+    "to" : 85
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 91,
+    "to" : 91
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParameters.java",
+    "from" : 92,
+    "to" : 92
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryMethod.java",
+    "from" : 44,
+    "to" : 44
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryMethod.java",
+    "from" : 450,
+    "to" : 451
+  } ]
+}, {
+  "issue" : 3263,
+  "fixedOn" : "2023-12-12",
+  "fixCommit" : "688e78b85167c6a99283355c62e428be8ba1cd6a",
+  "baseCommit" : "42a20a0c151f52de0f0c75cfb8c278a619baddec",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 144,
+    "to" : 144
+  } ]
+}, {
+  "issue" : 3277,
+  "fixedOn" : "2024-01-10",
+  "fixCommit" : "6d73fbc5f322fae38cbb2e11fb3e2841efb8fa6e",
+  "baseCommit" : "148beae6f37af6975c6fe8bfef796a197c35ea08",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 26,
+    "to" : 26
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 1915,
+    "to" : 1915
+  } ]
+}, {
+  "issue" : 3308,
+  "fixedOn" : "2024-01-10",
+  "fixCommit" : "148beae6f37af6975c6fe8bfef796a197c35ea08",
+  "baseCommit" : "5f924440b78f85862d83f978fdbeda10973b42eb",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 26,
+    "to" : 26
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 2158,
+    "to" : 2158
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 2218,
+    "to" : 2218
+  } ]
+}, {
+  "issue" : 3329,
+  "fixedOn" : "2024-02-01",
+  "fixCommit" : "8745b46dc73a69ea01f6296799cbbfdabfa3b7f8",
+  "baseCommit" : "4c6ffa9dc5afe7b44a814b5b0f52abb0003972ae",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 84,
+    "to" : 84
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 105,
+    "to" : 105
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 637,
+    "to" : 637
+  } ]
+}, {
+  "issue" : 3342,
+  "fixedOn" : "2024-02-01",
+  "fixCommit" : "6f8f63a74a32975ff2a864296e4106ee239978e9",
+  "baseCommit" : "8745b46dc73a69ea01f6296799cbbfdabfa3b7f8",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1292,
+    "to" : 1292
+  } ]
+}, {
+  "issue" : 3293,
+  "fixedOn" : "2024-02-13",
+  "fixCommit" : "b7fd665919bdf20aa7482623e480e925c3a1ec90",
+  "baseCommit" : "4a4f565888755fb362e816a16d0ce9da183b0ae6",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 30,
+    "to" : 30
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 51,
+    "to" : 51
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 81,
+    "to" : 82
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 115,
+    "to" : 115
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 128,
+    "to" : 128
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 114,
+    "to" : 115
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 116,
+    "to" : 116
+  } ]
+}, {
+  "issue" : 3356,
+  "fixedOn" : "2024-02-13",
+  "fixCommit" : "005c507eaaa8884b0b4162a20b4a1b414d074668",
+  "baseCommit" : "a4f23b5fc1418bd5386404aab5809ea89a5f28de",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 169,
+    "to" : 172
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 322,
+    "to" : 322
+  } ]
+}, {
+  "issue" : 3460,
+  "fixedOn" : "2024-05-13",
+  "fixCommit" : "d8d6591a066e7280466e71d3eb4b70e6e93b0a5b",
+  "baseCommit" : "8c1174f6ea4c2106c0689e087898384280d3af96",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ProcedureParameter.java",
+    "from" : 30,
+    "to" : 30
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ProcedureParameter.java",
+    "from" : 34,
+    "to" : 34
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ProcedureParameter.java",
+    "from" : 38,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ProcedureParameter.java",
+    "from" : 40,
+    "to" : 40
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ProcedureParameter.java",
+    "from" : 48,
+    "to" : 48
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ProcedureParameter.java",
+    "from" : 79,
+    "to" : 79
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 17,
+    "to" : 17
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 23,
+    "to" : 28
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 46,
+    "to" : 46
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 122,
+    "to" : 125
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 140,
+    "to" : 140
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 145,
+    "to" : 146
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 151,
+    "to" : 151
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 153,
+    "to" : 153
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 154,
+    "to" : 154
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 161,
+    "to" : 161
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 165,
+    "to" : 165
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributeSource.java",
+    "from" : 166,
+    "to" : 166
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributes.java",
+    "from" : 36,
+    "to" : 36
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureAttributes.java",
+    "from" : 90,
+    "to" : 90
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 45,
+    "to" : 45
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 122,
+    "to" : 122
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 127,
+    "to" : 130
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 139,
+    "to" : 139
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 142,
+    "to" : 143
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 146,
+    "to" : 146
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 239,
+    "to" : 239
+  } ]
+}, {
+  "issue" : 3499,
+  "fixedOn" : "2024-06-05",
+  "fixCommit" : "2cd6d00de975eaf1ac4711271227ca84b1707a34",
+  "baseCommit" : "cf40f3697261f6b39d1b3e779ee6a1c64b0ba311",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 177,
+    "to" : 177
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 178,
+    "to" : 178
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 478,
+    "to" : 478
+  } ]
+}, {
+  "issue" : 3505,
+  "fixedOn" : "2024-06-12",
+  "fixCommit" : "e2b05387a36aade713a0a963dfa69b889b2d046e",
+  "baseCommit" : "724555ac477880d5549746ed215c01b39f2d6633",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 25,
+    "to" : 25
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 210,
+    "to" : 210
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 300,
+    "to" : 300
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 301,
+    "to" : 301
+  } ]
+}, {
+  "issue" : 3546,
+  "fixedOn" : "2024-07-24",
+  "fixCommit" : "adf182eaa4c47caae94307e9c565d7581b720fe1",
+  "baseCommit" : "2d5146a028330bc68b4020f7c8853c130b1c26a1",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 120,
+    "to" : 120
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/AbstractStringBasedJpaQuery.java",
+    "from" : 132,
+    "to" : 132
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/NativeJpaQuery.java",
+    "from" : 28,
+    "to" : 28
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/NativeJpaQuery.java",
+    "from" : 73,
+    "to" : 78
+  } ]
+}, {
+  "issue" : 3550,
+  "fixedOn" : "2024-08-01",
+  "fixCommit" : "8a95dba706ec3c482f61d2bb5f8b44dacc4b2c61",
+  "baseCommit" : "c7e324286f3c78e88124bbd398101e2444c1e066",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/NamedQuery.java",
+    "from" : 133,
+    "to" : 133
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/NamedQuery.java",
+    "from" : 147,
+    "to" : 155
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/NamedQuery.java",
+    "from" : 156,
+    "to" : 156
+  } ]
+}, {
+  "issue" : 3427,
+  "fixedOn" : "2024-08-02",
+  "fixCommit" : "b02081b439acabf78b0d0497d11cdc4090bb0a0a",
+  "baseCommit" : "8a95dba706ec3c482f61d2bb5f8b44dacc4b2c61",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlSortedQueryTransformer.java",
+    "from" : 25,
+    "to" : 25
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlSortedQueryTransformer.java",
+    "from" : 32,
+    "to" : 32
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlSortedQueryTransformer.java",
+    "from" : 70,
+    "to" : 70
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlSortedQueryTransformer.java",
+    "from" : 81,
+    "to" : 81
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 25,
+    "to" : 25
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 48,
+    "to" : 48
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 50,
+    "to" : 50
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 98,
+    "to" : 133
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryTransformerSupport.java",
+    "from" : 56,
+    "to" : 56
+  } ]
+}, {
+  "issue" : 3579,
+  "fixedOn" : "2024-08-19",
+  "fixCommit" : "90a8b154549e6d311fc5c879e7f867cb854c7b7c",
+  "baseCommit" : "d82c6b1a3d3e1f3b0f9b8ffb60b62e0db45a667f",
+  "changes" : [ {
+    "path" : "spring-data-envers/src/main/java/org/springframework/data/envers/repository/support/EnversRevisionRepositoryImpl.java",
+    "from" : 99,
+    "to" : 99
+  } ]
+}, {
+  "issue" : 3600,
+  "fixedOn" : "2024-09-02",
+  "fixCommit" : "d08b69d45c74f1e730569e6e228a98ae5c6f5510",
+  "baseCommit" : "b00220b50d789b1926f55df7fb7b3360d0486755",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 101,
+    "to" : 101
+  } ]
+}, {
+  "issue" : 3628,
+  "fixedOn" : "2024-09-30",
+  "fixCommit" : "651ec32681161a2c63767a2704fa45640a2c87a0",
+  "baseCommit" : "ea0bd8c5e9bb9a10707434366162ad5a0208dd9b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 2018,
+    "to" : 2019
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 2026,
+    "to" : 2026
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 2049,
+    "to" : 2053
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 2147,
+    "to" : 2170
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 2282,
+    "to" : 2311
+  } ]
+}, {
+  "issue" : 1759,
+  "fixedOn" : "2024-10-21",
+  "fixCommit" : "8c0e0450951152f5091b03e83562041d0e9ca4ea",
+  "baseCommit" : "1bee6004cb1b3d8d35f66747576a802cb2e67294",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 18,
+    "to" : 21
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 27,
+    "to" : 27
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 141,
+    "to" : 141
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StoredProcedureJpaQuery.java",
+    "from" : 144,
+    "to" : 145
+  } ]
+}, {
+  "issue" : 3682,
+  "fixedOn" : "2024-11-21",
+  "fixCommit" : "264ea10517ccb68db0594026ffbf9844fadb2c64",
+  "baseCommit" : "f8b74eda5b75a79cf92b8ff1e2c0b86ce808d89d",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/Jpa21Utils.java",
+    "from" : 132,
+    "to" : 132
+  } ]
+}, {
+  "issue" : 2757,
+  "fixedOn" : "2024-12-03",
+  "fixCommit" : "7998ec79e13d928bb62bd3001c725a7b86395424",
+  "baseCommit" : "4384fb5633c2e2abc028c9a3608775ee5889f083",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/NativeJpaQuery.java",
+    "from" : 96,
+    "to" : 98
+  } ]
+}, {
+  "issue" : 3707,
+  "fixedOn" : "2024-12-10",
+  "fixCommit" : "3d03ace8523f0e2e140f175bd614504f93afa6c4",
+  "baseCommit" : "61d1b6197ca673efd7ef02a3eedc31229ebc27c9",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 357,
+    "to" : 357
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 361,
+    "to" : 361
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 376,
+    "to" : 376
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 466,
+    "to" : 466
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 475,
+    "to" : 475
+  } ]
+}, {
+  "issue" : 3739,
+  "fixedOn" : "2025-01-09",
+  "fixCommit" : "90f7ed99fd1f5da16bc756e4f1f865a5009fb3a2",
+  "baseCommit" : "dcf4991f39e5891c9b073d47ee8ed0f6d3bfef96",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1041,
+    "to" : 1042
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1087,
+    "to" : 1087
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1089,
+    "to" : 1103
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1104,
+    "to" : 1104
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1107,
+    "to" : 1109
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1111,
+    "to" : 1111
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1113,
+    "to" : 1118
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1119,
+    "to" : 1119
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1121,
+    "to" : 1122
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1123,
+    "to" : 1123
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1128,
+    "to" : 1128
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1252,
+    "to" : 1252
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTokens.java",
+    "from" : 49,
+    "to" : 49
+  } ]
+}, {
+  "issue" : 3726,
+  "fixedOn" : "2025-01-13",
+  "fixCommit" : "643a3a95f5a35017bf293782855a4f78576a140b",
+  "baseCommit" : "3e99eeeae44d4da8c7d24fec4cae2e5e4dca1921",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 38,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 68,
+    "to" : 68
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 192,
+    "to" : 192
+  } ]
+}, {
+  "issue" : 3744,
+  "fixedOn" : "2025-01-14",
+  "fixCommit" : "6d13559a3d1aea9751e6ac8da7b8cef8bb0d0a17",
+  "baseCommit" : "f2d1a358fbc0b931a4b5c406a1743b4e3c9e1f75",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 130,
+    "to" : 134
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 188,
+    "to" : 188
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 192,
+    "to" : 192
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 196,
+    "to" : 196
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 246,
+    "to" : 246
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 261,
+    "to" : 262
+  } ]
+}, {
+  "issue" : 3756,
+  "fixedOn" : "2025-01-29",
+  "fixCommit" : "88b6ea2f99a9e480f45c22af1a4de074cd004e81",
+  "baseCommit" : "9f03598c900d6e390b04d1b5b5737f6fb7b9d443",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryParameterSetterFactory.java",
+    "from" : 243,
+    "to" : 243
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryParameterSetterFactory.java",
+    "from" : 245,
+    "to" : 245
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryParameterSetterFactory.java",
+    "from" : 246,
+    "to" : 246
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 75,
+    "to" : 75
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 89,
+    "to" : 89
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 120,
+    "to" : 121
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 123,
+    "to" : 126
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 128,
+    "to" : 128
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 246,
+    "to" : 247
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/StringQuery.java",
+    "from" : 353,
+    "to" : 354
+  } ]
+}, {
+  "issue" : 3761,
+  "fixedOn" : "2025-02-05",
+  "fixCommit" : "b90ab188b3dc4a955c53d0eb612e6ba3cb57902f",
+  "baseCommit" : "85710568a06eab1acb03b4ebfece1c7eafe78eb5",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/Querydsl.java",
+    "from" : 127,
+    "to" : 129
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/Querydsl.java",
+    "from" : 131,
+    "to" : 132
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 741,
+    "to" : 741
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 754,
+    "to" : 754
+  } ]
+}, {
+  "issue" : 3762,
+  "fixedOn" : "2025-02-05",
+  "fixCommit" : "16495066f8eba96f386f981455f106b6cea06a97",
+  "baseCommit" : "b90ab188b3dc4a955c53d0eb612e6ba3cb57902f",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 150,
+    "to" : 150
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 164,
+    "to" : 164
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 173,
+    "to" : 173
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 187,
+    "to" : 187
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 193,
+    "to" : 193
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 208,
+    "to" : 208
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 249,
+    "to" : 249
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryByPredicate.java",
+    "from" : 258,
+    "to" : 258
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 96,
+    "to" : 97
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 128,
+    "to" : 128
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 142,
+    "to" : 142
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 151,
+    "to" : 151
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 164,
+    "to" : 164
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 169,
+    "to" : 169
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 175,
+    "to" : 175
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 181,
+    "to" : 181
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 196,
+    "to" : 196
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 198,
+    "to" : 198
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 213,
+    "to" : 213
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 233,
+    "to" : 233
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FetchableFluentQueryBySpecification.java",
+    "from" : 242,
+    "to" : 242
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FluentQuerySupport.java",
+    "from" : 24,
+    "to" : 24
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FluentQuerySupport.java",
+    "from" : 53,
+    "to" : 53
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FluentQuerySupport.java",
+    "from" : 96,
+    "to" : 96
+  } ]
+}, {
+  "issue" : 3763,
+  "fixedOn" : "2025-03-06",
+  "fixCommit" : "44c88dbbe72a2de138e50d95f7aa567303656021",
+  "baseCommit" : "4376c4124439a57e838978562f24a5ff899ac510",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 59,
+    "to" : 59
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 106,
+    "to" : 106
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 124,
+    "to" : 124
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 161,
+    "to" : 161
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/convert/QueryByExamplePredicateBuilder.java",
+    "from" : 174,
+    "to" : 175
+  } ]
+}, {
+  "issue" : 3829,
+  "fixedOn" : "2025-04-08",
+  "fixCommit" : "8a703494eb54a7fdf417529cac289206e84335ca",
+  "baseCommit" : "dbd4e532d2eb229b8449458f7851e9ec6e814cfc",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 2319,
+    "to" : 2319
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 2324,
+    "to" : 2324
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 2329,
+    "to" : 2329
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 2334,
+    "to" : 2334
+  } ]
+}, {
+  "issue" : 3832,
+  "fixedOn" : "2025-04-09",
+  "fixCommit" : "4f995849d007819620fde85390a2f8d9ba821124",
+  "baseCommit" : "8a703494eb54a7fdf417529cac289206e84335ca",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 2110,
+    "to" : 2110
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 2115,
+    "to" : 2115
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 2120,
+    "to" : 2120
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 2125,
+    "to" : 2125
+  } ]
+}, {
+  "issue" : 3834,
+  "fixedOn" : "2025-04-09",
+  "fixCommit" : "101259839d8bc329a4ed1ae94f44bac1e9753cff",
+  "baseCommit" : "de1d6a1c72fc12e1fdbc60bee19acc7b167d4415",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 1158,
+    "to" : 1159
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 1081,
+    "to" : 1082
+  } ]
+}, {
+  "issue" : 3835,
+  "fixedOn" : "2025-04-14",
+  "fixCommit" : "b8e8121b16aa448567cb5901e179f1de5a6f7e20",
+  "baseCommit" : "101259839d8bc329a4ed1ae94f44bac1e9753cff",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 1192,
+    "to" : 1193
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 1195,
+    "to" : 1195
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 1197,
+    "to" : 1197
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 1200,
+    "to" : 1200
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 1115,
+    "to" : 1115
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 1117,
+    "to" : 1117
+  } ]
+}, {
+  "issue" : 3911,
+  "fixedOn" : "2025-06-10",
+  "fixCommit" : "3d28143f22bfc3b29c29a42ea6eb70120581cdbd",
+  "baseCommit" : "98e801cfd5f56a933cc96c26144b7f3d0244627b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 198,
+    "to" : 198
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 203,
+    "to" : 203
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 205,
+    "to" : 205
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 208,
+    "to" : 208
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 394,
+    "to" : 394
+  } ]
+}, {
+  "issue" : 3990,
+  "fixedOn" : "2025-08-26",
+  "fixCommit" : "d73a925651678ad3a1822ef089865e4e3acad7de",
+  "baseCommit" : "6bf361063367a2bb8119ed6ae3056a1f758c561b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 97,
+    "to" : 97
+  } ]
+}, {
+  "issue" : 4012,
+  "fixedOn" : "2025-09-16",
+  "fixCommit" : "18db5faf26cd5ea273fcbe33c8b4fd0742b7eb73",
+  "baseCommit" : "bc234f0406f29b96d4fb748c53e6c613671816d4",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 133,
+    "to" : 133
+  } ]
+}, {
+  "issue" : 3999,
+  "fixedOn" : "2025-09-18",
+  "fixCommit" : "10c80247f87818133f2b84c607a45060a93d6429",
+  "baseCommit" : "2dacd711ab8ff3c180e70bb10c38c0f7a28a7bd5",
+  "changes" : [ {
+    "path" : "spring-data-envers/src/main/java/org/springframework/data/envers/repository/support/EnversRevisionRepositoryImpl.java",
+    "from" : 188,
+    "to" : 188
+  }, {
+    "path" : "spring-data-envers/src/main/java/org/springframework/data/envers/repository/support/EnversRevisionRepositoryImpl.java",
+    "from" : 190,
+    "to" : 191
+  } ]
+}, {
+  "issue" : 4023,
+  "fixedOn" : "2025-09-26",
+  "fixCommit" : "ee039fe094bdabec3a6c9e02422a9fd4194373f2",
+  "baseCommit" : "a5b5c2e610a3fffa3c736ff878c21747bc63c150",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/DeleteSpecification.java",
+    "from" : 2,
+    "to" : 2
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/DeleteSpecification.java",
+    "from" : 38,
+    "to" : 40
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/DeleteSpecification.java",
+    "from" : 42,
+    "to" : 42
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/DeleteSpecification.java",
+    "from" : 49,
+    "to" : 49
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/DeleteSpecification.java",
+    "from" : 162,
+    "to" : 162
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/PredicateSpecification.java",
+    "from" : 2,
+    "to" : 2
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/PredicateSpecification.java",
+    "from" : 37,
+    "to" : 39
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/PredicateSpecification.java",
+    "from" : 41,
+    "to" : 41
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/PredicateSpecification.java",
+    "from" : 48,
+    "to" : 48
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/PredicateSpecification.java",
+    "from" : 116,
+    "to" : 116
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/Specification.java",
+    "from" : 38,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/Specification.java",
+    "from" : 40,
+    "to" : 41
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/Specification.java",
+    "from" : 51,
+    "to" : 51
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/Specification.java",
+    "from" : 57,
+    "to" : 57
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/Specification.java",
+    "from" : 178,
+    "to" : 178
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/UpdateSpecification.java",
+    "from" : 2,
+    "to" : 2
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/UpdateSpecification.java",
+    "from" : 38,
+    "to" : 40
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/UpdateSpecification.java",
+    "from" : 42,
+    "to" : 42
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/UpdateSpecification.java",
+    "from" : 49,
+    "to" : 49
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/domain/UpdateSpecification.java",
+    "from" : 183,
+    "to" : 183
+  } ]
+}, {
+  "issue" : 4029,
+  "fixedOn" : "2025-10-02",
+  "fixCommit" : "c0d18705e58e41bb872b0c25a071cc217d255d07",
+  "baseCommit" : "a15ebdbcbafde3f45efdc1e05a583d1876df2bed",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/QueriesFactory.java",
+    "from" : 59,
+    "to" : 59
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/QueriesFactory.java",
+    "from" : 126,
+    "to" : 126
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/QueriesFactory.java",
+    "from" : 141,
+    "to" : 141
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/QueriesFactory.java",
+    "from" : 144,
+    "to" : 144
+  } ]
+}, {
+  "issue" : 4094,
+  "fixedOn" : "2025-11-24",
+  "fixCommit" : "aa465ee2fb680bfaf9d8c94839dbf46c02b79430",
+  "baseCommit" : "22eb1435b4688eaae8753216441be6516b5e8ee3",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 25,
+    "to" : 25
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 717,
+    "to" : 717
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 753,
+    "to" : 754
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 793,
+    "to" : 793
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 829,
+    "to" : 829
+  } ]
+}, {
+  "issue" : 4096,
+  "fixedOn" : "2025-11-24",
+  "fixCommit" : "22eb1435b4688eaae8753216441be6516b5e8ee3",
+  "baseCommit" : "614ce6c503aa0a439a73695540c3274a04cf9e2f",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotRepositoryFragmentSupport.java",
+    "from" : 17,
+    "to" : 17
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotRepositoryFragmentSupport.java",
+    "from" : 23,
+    "to" : 23
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotRepositoryFragmentSupport.java",
+    "from" : 169,
+    "to" : 169
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 229,
+    "to" : 229
+  } ]
+}, {
+  "issue" : 4102,
+  "fixedOn" : "2025-11-26",
+  "fixCommit" : "ae98285b0f5dfb10993cc8d9f4035c9b0375bb87",
+  "baseCommit" : "858ac1ae03520e4b6bc3e4cdd1df82ca73b338a3",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 659,
+    "to" : 659
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRepositoryContributor.java",
+    "from" : 210,
+    "to" : 210
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/StringAotQuery.java",
+    "from" : 176,
+    "to" : 176
+  } ]
+}, {
+  "issue" : 4098,
+  "fixedOn" : "2025-12-01",
+  "fixCommit" : "05aff85875c7e3e819cf1ecc356bd5ed9cf515e3",
+  "baseCommit" : "9a547d36b4120450035e5d08ca1938eb8a34d3ab",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 45,
+    "to" : 45
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 207,
+    "to" : 207
+  } ]
+}, {
+  "issue" : 4112,
+  "fixedOn" : "2025-12-05",
+  "fixCommit" : "5dbf808ba385cc86b6addaa0462bb59696f383d5",
+  "baseCommit" : "32a4286a11f2298d59f90a54919d187ccd45c718",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 231,
+    "to" : 231
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 234,
+    "to" : 234
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 241,
+    "to" : 241
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 288,
+    "to" : 288
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 310,
+    "to" : 311
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 313,
+    "to" : 313
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 316,
+    "to" : 316
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 323,
+    "to" : 323
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 327,
+    "to" : 329
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 69,
+    "to" : 69
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 83,
+    "to" : 83
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 87,
+    "to" : 87
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 88,
+    "to" : 88
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 95,
+    "to" : 95
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 105,
+    "to" : 105
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 109,
+    "to" : 109
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 120,
+    "to" : 120
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterMetadataProvider.java",
+    "from" : 207,
+    "to" : 207
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 33,
+    "to" : 33
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 73,
+    "to" : 73
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 98,
+    "to" : 98
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 296,
+    "to" : 296
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 393,
+    "to" : 393
+  } ]
+}, {
+  "issue" : 4131,
+  "fixedOn" : "2026-01-06",
+  "fixCommit" : "c451d750eabb1606c20f8629327699631ea181af",
+  "baseCommit" : "024d5fea781e991e32289d1fb660a805319d55d5",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 170,
+    "to" : 170
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 206,
+    "to" : 206
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 476,
+    "to" : 476
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 755,
+    "to" : 755
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 787,
+    "to" : 787
+  } ]
+}, {
+  "issue" : 4152,
+  "fixedOn" : "2026-01-12",
+  "fixCommit" : "a8859ad5d436371b504c87c7147874d261251f92",
+  "baseCommit" : "d5d8c69786b86a9c9f0417296c3e05c786b63209",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 18,
+    "to" : 18
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 96,
+    "to" : 96
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 130,
+    "to" : 130
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 216,
+    "to" : 216
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 227,
+    "to" : 227
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 337,
+    "to" : 338
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 344,
+    "to" : 344
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 600,
+    "to" : 600
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 648,
+    "to" : 648
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRepositoryContributor.java",
+    "from" : 19,
+    "to" : 19
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRepositoryContributor.java",
+    "from" : 38,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRepositoryContributor.java",
+    "from" : 231,
+    "to" : 231
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRepositoryContributor.java",
+    "from" : 238,
+    "to" : 238
+  } ]
+}, {
+  "issue" : 4172,
+  "fixedOn" : "2026-01-26",
+  "fixCommit" : "5a8f0c3925de795a0fb1653aa34e46e2661ff3c5",
+  "baseCommit" : "c5addc71ecb4b7cc85ccf9190f17a0543a5e3d78",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 812,
+    "to" : 815
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 827,
+    "to" : 827
+  } ]
+}, {
+  "issue" : 4174,
+  "fixedOn" : "2026-01-27",
+  "fixCommit" : "4c07cffa41326b816015c79c2a8d063550435d6e",
+  "baseCommit" : "5a8f0c3925de795a0fb1653aa34e46e2661ff3c5",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FluentQuerySupport.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FluentQuerySupport.java",
+    "from" : 24,
+    "to" : 25
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FluentQuerySupport.java",
+    "from" : 26,
+    "to" : 26
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/FluentQuerySupport.java",
+    "from" : 64,
+    "to" : 64
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 802,
+    "to" : 803
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 810,
+    "to" : 810
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 838,
+    "to" : 839
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 841,
+    "to" : 843
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 845,
+    "to" : 846
+  } ]
+}, {
+  "issue" : 4207,
+  "fixedOn" : "2026-03-09",
+  "fixCommit" : "6ea25ea1ec733525b701d1f850803b5b28db25d5",
+  "baseCommit" : "858bb72a69b2a0752106440f3d13ec2108474fe9",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 28,
+    "to" : 28
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 30,
+    "to" : 30
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 45,
+    "to" : 45
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 46,
+    "to" : 46
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 48,
+    "to" : 48
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 69,
+    "to" : 69
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 185,
+    "to" : 186
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/AotMetamodel.java",
+    "from" : 226,
+    "to" : 226
+  } ]
+}, {
+  "issue" : 4223,
+  "fixedOn" : "2026-03-27",
+  "fixCommit" : "ed8b9e4fb36eb1ccbda43c9360f1aee4d5d94e2e",
+  "baseCommit" : "15900a6b34bcc6ec6d89e2d492d29f396eee01dc",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 405,
+    "to" : 405
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 407,
+    "to" : 407
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 412,
+    "to" : 412
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 421,
+    "to" : 421
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 424,
+    "to" : 424
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 253,
+    "to" : 253
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/ParameterBinding.java",
+    "from" : 344,
+    "to" : 344
+  } ]
+}, {
+  "issue" : 4227,
+  "fixedOn" : "2026-04-09",
+  "fixCommit" : "f66174ba37bfa6cf4af06b86b6bdf2d79b093df9",
+  "baseCommit" : "b18074660def63059ac0d272ddc40d246f077464",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 388,
+    "to" : 388
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 407,
+    "to" : 407
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 500,
+    "to" : 500
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/support/SimpleJpaRepository.java",
+    "from" : 604,
+    "to" : 604
+  } ]
+}, {
+  "issue" : 4228,
+  "fixedOn" : "2026-04-10",
+  "fixCommit" : "0ba586a42d680da8b2554522155bae55fb6df6bf",
+  "baseCommit" : "f66174ba37bfa6cf4af06b86b6bdf2d79b093df9",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaTypeFilters.java",
+    "from" : 30,
+    "to" : 30
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaTypeFilters.java",
+    "from" : 41,
+    "to" : 41
+  } ]
+}, {
+  "issue" : 4230,
+  "fixedOn" : "2026-04-17",
+  "fixCommit" : "c4528e297b4bec97ac8bca433513e91d37bb1608",
+  "baseCommit" : "5697b969b26e58d52dbfec4f8c9a3c045f7b8dc2",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaCountQueryCreator.java",
+    "from" : 79,
+    "to" : 79
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PartTreeJpaQuery.java",
+    "from" : 71,
+    "to" : 71
+  } ]
+}, {
+  "issue" : 4242,
+  "fixedOn" : "2026-06-02",
+  "fixCommit" : "08ed0cf88207c21ce7119c2e8a92a31272e21564",
+  "baseCommit" : "034c6b32c7bdc3165047c109a67cbd096bb43d46",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 92,
+    "to" : 92
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryUtils.java",
+    "from" : 187,
+    "to" : 187
+  } ]
+}, {
+  "issue" : 4272,
+  "fixedOn" : "2026-06-05",
+  "fixCommit" : "c8a08b3a534a40109c55759a8ac4964be9eaef74",
+  "baseCommit" : "d5afe316596bd1c7ff08c33fa81105572e5bcc7b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 38,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 276,
+    "to" : 278
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 285,
+    "to" : 285
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 556,
+    "to" : 557
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlQueryRenderer.java",
+    "from" : 732,
+    "to" : 732
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 39,
+    "to" : 39
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1119,
+    "to" : 1119
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlQueryRenderer.java",
+    "from" : 1123,
+    "to" : 1123
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 38,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 277,
+    "to" : 279
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 286,
+    "to" : 286
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 558,
+    "to" : 559
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlQueryRenderer.java",
+    "from" : 736,
+    "to" : 736
+  } ]
+}, {
+  "issue" : 4342,
+  "fixedOn" : "2026-09-18",
+  "fixCommit" : "5604a91a5487fea346428900bd02cf090ddf63a3",
+  "baseCommit" : "732030cddca1929e6146f024335937e214726571",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 45,
+    "to" : 45
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 76,
+    "to" : 76
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 88,
+    "to" : 88
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 170,
+    "to" : 170
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlSortedQueryTransformer.java",
+    "from" : 173,
+    "to" : 173
+  } ]
+}, {
+  "issue" : 4355,
+  "fixedOn" : "2026-09-18",
+  "fixCommit" : "a2d82353236c9a14254c02af9e1476567bcca43e",
+  "baseCommit" : "5b1873b2ad218fcb4e723a448a738922264c926b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 18,
+    "to" : 18
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 24,
+    "to" : 24
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 27,
+    "to" : 27
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 76,
+    "to" : 76
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 106,
+    "to" : 106
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 108,
+    "to" : 108
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 112,
+    "to" : 126
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 127,
+    "to" : 127
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JSqlParserQueryEnhancer.java",
+    "from" : 129,
+    "to" : 129
+  } ]
+}, {
+  "issue" : 4359,
+  "fixedOn" : "2026-09-29",
+  "fixCommit" : "68ce3eda594f01114e21fa2c697a3bbddb86f4b9",
+  "baseCommit" : "f11f0f43af71e437a4192650d2dc5c3345a34d64",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlOrderExpressionVisitor.java",
+    "from" : 63,
+    "to" : 63
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlOrderExpressionVisitor.java",
+    "from" : 722,
+    "to" : 726
+  } ]
+}, {
+  "issue" : 4382,
+  "fixedOn" : "2026-10-13",
+  "fixCommit" : "96b0c4115703216d54c362cf442f6774df90ea3b",
+  "baseCommit" : "1cd574830090625cd3ab9de621cd3f7b0cd60cc1",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRepositoryContributor.java",
+    "from" : 76,
+    "to" : 76
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaRepositoryContributor.java",
+    "from" : 151,
+    "to" : 151
+  } ]
+}, {
+  "issue" : 4341,
+  "fixedOn" : "2026-10-15",
+  "fixCommit" : "493c22af72eb8156dec71d4544dddeca9b43a5ec",
+  "baseCommit" : "646a600b2ad0a779f3fdfd30f59a4285cb58f527",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 18,
+    "to" : 18
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 21,
+    "to" : 21
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 23,
+    "to" : 24
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 35,
+    "to" : 36
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 72,
+    "to" : 87
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 111,
+    "to" : 111
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 113,
+    "to" : 113
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 115,
+    "to" : 115
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 117,
+    "to" : 140
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 142,
+    "to" : 144
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 147,
+    "to" : 147
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 149,
+    "to" : 150
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 152,
+    "to" : 161
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/EqlCountQueryTransformer.java",
+    "from" : 163,
+    "to" : 163
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 18,
+    "to" : 18
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 21,
+    "to" : 21
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 22,
+    "to" : 22
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 24,
+    "to" : 25
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 37,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 90,
+    "to" : 106
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 157,
+    "to" : 159
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 161,
+    "to" : 162
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 164,
+    "to" : 189
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 192,
+    "to" : 194
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 204,
+    "to" : 204
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 206,
+    "to" : 206
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 208,
+    "to" : 208
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 210,
+    "to" : 210
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 223,
+    "to" : 223
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 225,
+    "to" : 226
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 228,
+    "to" : 228
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 230,
+    "to" : 237
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlCountQueryTransformer.java",
+    "from" : 239,
+    "to" : 239
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 18,
+    "to" : 18
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 20,
+    "to" : 20
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 21,
+    "to" : 21
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 23,
+    "to" : 24
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 35,
+    "to" : 36
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 72,
+    "to" : 87
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 111,
+    "to" : 111
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 113,
+    "to" : 113
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 115,
+    "to" : 115
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 117,
+    "to" : 140
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 142,
+    "to" : 143
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 145,
+    "to" : 145
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 148,
+    "to" : 148
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 150,
+    "to" : 151
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 153,
+    "to" : 162
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpqlCountQueryTransformer.java",
+    "from" : 164,
+    "to" : 164
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTokens.java",
+    "from" : 23,
+    "to" : 23
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTokens.java",
+    "from" : 28,
+    "to" : 28
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTokens.java",
+    "from" : 86,
+    "to" : 86
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTokens.java",
+    "from" : 93,
+    "to" : 93
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 20,
+    "to" : 21
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 23,
+    "to" : 23
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 27,
+    "to" : 27
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 32,
+    "to" : 32
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 34,
+    "to" : 35
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 37,
+    "to" : 39
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 42,
+    "to" : 137
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 138,
+    "to" : 138
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/QueryTransformers.java",
+    "from" : 140,
+    "to" : 140
+  } ]
+}, {
+  "issue" : 4379,
+  "fixedOn" : "2026-10-15",
+  "fixCommit" : "07e56e0364e107b0ad63b4faeee9cc5d12ab8162",
+  "baseCommit" : "4e60b2a4fc27ab617013752305ebdf1181664d33",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 38,
+    "to" : 38
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 484,
+    "to" : 484
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 490,
+    "to" : 490
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 492,
+    "to" : 494
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/config/JpaRepositoryConfigExtension.java",
+    "from" : 496,
+    "to" : 496
+  } ]
+}, {
+  "issue" : 4385,
+  "fixedOn" : "2026-10-15",
+  "fixCommit" : "e8f27309e54470dd6fe4b8def80c9900cab4e162",
+  "baseCommit" : "07e56e0364e107b0ad63b4faeee9cc5d12ab8162",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaParametersParameterAccessor.java",
+    "from" : 116,
+    "to" : 116
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/JpaQueryCreator.java",
+    "from" : 545,
+    "to" : 545
+  } ]
+}, {
+  "issue" : 4387,
+  "fixedOn" : "2026-10-15",
+  "fixCommit" : "0d38e0c5dc2053934a5167a92dbb8e2bcf0d4c69",
+  "baseCommit" : "eb55201b2b73e7420a14cd4ccf9fce869dc6839d",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 69,
+    "to" : 69
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/aot/JpaCodeBlocks.java",
+    "from" : 719,
+    "to" : 719
+  } ]
+}, {
+  "issue" : 4403,
+  "fixedOn" : "2026-11-05",
+  "fixCommit" : "659cf5d240ecd4419f0ec8240b4ed3002f7f1fba",
+  "baseCommit" : "e382cebe93dd5587a51d286fe07df7a5e50152d0",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/PreprocessedQuery.java",
+    "from" : 420,
+    "to" : 420
+  } ]
+}, {
+  "issue" : 4417,
+  "fixedOn" : "2026-11-09",
+  "fixCommit" : "bc547d09765b6494a0d5a0d32d3f48d195db5c74",
+  "baseCommit" : "cacd301b536f89a89d6d84e0d21ba150c8507e3b",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/KeysetScrollDelegate.java",
+    "from" : 36,
+    "to" : 36
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/KeysetScrollDelegate.java",
+    "from" : 177,
+    "to" : 177
+  }, {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/KeysetScrollDelegate.java",
+    "from" : 182,
+    "to" : 182
+  } ]
+}, {
+  "issue" : 4425,
+  "fixedOn" : "2026-11-12",
+  "fixCommit" : "eb76db63c31140e4a384fbd0879384432da6a980",
+  "baseCommit" : "6c954a73ede69ff7aab6fe8d468bf68e5cc4c163",
+  "changes" : [ {
+    "path" : "spring-data-jpa/src/main/java/org/springframework/data/jpa/repository/query/HqlOrderExpressionVisitor.java",
+    "from" : 321,
+    "to" : 321
+  } ]
+} ]

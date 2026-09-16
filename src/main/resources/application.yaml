@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: bug-locator
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${SERVER_PORT:8080}
+
+bug-locator:
+  data-dir: ${DATA_DIR:data}
+  repository:
+    dir: ${REPOSITORY_DIR:${bug-locator.data-dir}/repo}
+    project: ${REPOSITORY_PROJECT:spring-projects/spring-data-jpa}
+    # Fixed, so that everybody gets the same dataset and the same search results.
+    revision: ${REPOSITORY_REVISION:f3ddf892d}
+  search:
+    method: hybrid
+    settings: # The best recall@5 on the tuning bugs, see eval/tuning.md.
+      name-boost: 2
+      vector-weight: 0.7
+      rerank-candidates: 30
+  ollama:
+    url: ${OLLAMA_URL:http://127.0.0.1:11434}
+    chat-model: ${CHAT_MODEL:qwen3.5:4b}
+    embedding-model: ${EMBEDDING_MODEL:embeddinggemma:300m-qat-q4_0}
+    context-tokens: 8192
+    timeout: 3m
