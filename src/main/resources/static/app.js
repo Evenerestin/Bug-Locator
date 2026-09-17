@@ -133,6 +133,11 @@ function renderPlace(path, place, open) {
     element('div', { className: 'place-actions' }, explain, link, answer));
 }
 
+/** A method says more about a bug than the outline of its class. */
+function chatPlace(file) {
+  return (file.places.find(place => place.kind === 'METHOD') ?? file.places[0]).id;
+}
+
 function renderResults(files) {
   if (!files.length) {
     byId('results').replaceChildren(element('p', { className: 'empty', textContent: 'Nothing found. Add more detail to the report.' }));
@@ -158,7 +163,7 @@ byId('locate').onsubmit = event => {
   byId('chat').hidden = true;
   busy(byId('find'), waiting, 'Searching…', async () => {
     const files = await api('locate', { report });
-    current = { report, places: files.map(file => file.places[0].id) };
+    current = { report, places: files.map(chatPlace) };
     history = [];
     byId('messages').replaceChildren();
     renderResults(files);

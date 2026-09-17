@@ -1,6 +1,9 @@
 spring:
   application:
     name: bug-locator
+  mvc:
+    problemdetails:
+      enabled: true
 server:
   address: ${SERVER_ADDRESS:127.0.0.1}
   port: ${SERVER_PORT:8080}

@@ -38,7 +38,7 @@ class LocatorController {
 
     record LocateRequest(@NotBlank @Size(max = MAX_REPORT) String report) {}
 
-    record Place(String id, String name, int startLine, int endLine, List<CodeChunk.Line> lines) {}
+    record Place(String id, String name, CodeChunk.Kind kind, int startLine, int endLine, List<CodeChunk.Line> lines) {}
 
     record FileView(String path, List<Place> places) {}
 
@@ -113,6 +113,6 @@ class LocatorController {
     }
 
     private static Place view(CodeChunk chunk) {
-        return new Place(chunk.id(), chunk.name(), chunk.startLine(), chunk.endLine(), chunk.lines());
+        return new Place(chunk.id(), chunk.name(), chunk.kind(), chunk.startLine(), chunk.endLine(), chunk.lines());
     }
 }
