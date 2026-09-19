@@ -48,6 +48,12 @@ class LocatorControllerTest {
     }
 
     @Test
+    void acceptsAReportWithALongStackTrace() throws Exception {
+        mvc.perform(json("/api/locate", "{\"report\": \"" + "at a.b.C ".repeat(7000) + "\"}"))
+                .andExpect(status().isOk());
+    }
+
+    @Test
     void rejectsAnEmptyReport() throws Exception {
         mvc.perform(json("/api/locate", "{\"report\": \" \"}")).andExpect(status().isBadRequest());
     }

@@ -32,7 +32,8 @@ class LocatorController {
     private static final Logger log = LoggerFactory.getLogger(LocatorController.class);
     private static final int FILES = 5;
     private static final int PLACES_PER_FILE = 3;
-    private static final int MAX_REPORT = 20_000;
+    /** Real reports with stack traces reach 60,000 characters. */
+    private static final int MAX_REPORT = 100_000;
 
     record Status(boolean ready, String problem, String project, String commit, Integer places) {}
 
